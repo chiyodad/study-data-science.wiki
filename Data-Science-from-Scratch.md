@@ -5,7 +5,7 @@
 # ch2
 
 ### anaconda 설치하기
-1. 홈페이지에서 다운받기
+1. 홈페이지에서 다운받기  
 https://www.continuum.io/downloads
 
 2. pip 로 설치하기
